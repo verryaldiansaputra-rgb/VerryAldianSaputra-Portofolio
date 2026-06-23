@@ -1,0 +1,21 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2A3B72" />
+      <stop offset="1" stop-color="#11354F" />
+    </linearGradient>
+    <linearGradient id="hair" x1="60" y1="60" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5D8CFF" />
+      <stop offset="1" stop-color="#39D3FF" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="32" fill="url(#bg)" />
+  <circle cx="120" cy="96" r="44" fill="#F5F7FF" />
+  <path d="M76 118C76 99.6406 91.6406 84 110 84H130C148.359 84 164 99.6406 164 118V136H76V118Z" fill="url(#hair)" opacity="0.9" />
+  <path d="M102 121C102 120.447 102.447 120 103 120H137C137.553 120 138 120.447 138 121V133C138 133.553 137.553 134 137 134H103C102.447 134 102 133.553 102 133V121Z" fill="#19233D" />
+  <ellipse cx="100" cy="94" rx="6" ry="8" fill="#19233D" />
+  <ellipse cx="140" cy="94" rx="6" ry="8" fill="#19233D" />
+  <path d="M104 110C110 116 130 116 136 110" stroke="#19233D" stroke-width="4" stroke-linecap="round" />
+  <path d="M72 172C88 158 110 152 120 152C130 152 152 158 168 172" stroke="#F5F7FF" stroke-width="18" stroke-linecap="round" />
+  <path d="M72 172C90 180 110 184 120 184C130 184 150 180 168 172" stroke="#5D8CFF" stroke-width="10" stroke-linecap="round" />
+</svg>
